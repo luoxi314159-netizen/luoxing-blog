@@ -1,10 +1,23 @@
 # 上线手册（0 成本）
 
-目标：把 `my-blog` 发到公网，并且能用站内后台「写文章 / 插图 / 上传」实时更新。
+目标：把 `luoxing-blog`（本仓库根 = 网站根）发到公网，并且能用站内后台「写文章 / 插图 / 上传」实时更新。
 
 整体分三步：**① 建 GitHub 仓库并上传文件 → ② 用 Cloudflare / EdgeOne 托管 → ③ 打开后台配置 Token**。
 
 > 因为后台是用 GitHub 接口发布的，所以线上站点必须**从 GitHub 仓库构建**，这样你一发内容，网站就会自动重新部署。
+
+## 现状（2026-12-04 核对）
+
+- 仓库：`luoxi314159-netizen/luoxing-blog`（Public，默认分支 `main`）
+- 托管：**EdgeOne Pages**（响应头 `Server: edgeone makers`）
+- 域名：`少女终末旅行.top` → `xn--vust4d76m5mbtx4dx6l.top`（中文域名，链接里一律用 punycode）
+- 访问：`http://xn--vust4d76m5mbtx4dx6l.top/`，博客 `/blog/`
+- ⚠️ **HTTPS 证书仍是 EdgeOne 默认证书 `*.cdn.myqcloud.com`**，`https://` 会报证书不匹配；
+  需在 EdgeOne 控制台为该域名申请免费 DV 证书并开启「强制 HTTPS 跳转」。在修好之前，
+  **不要在该域名下输入 GitHub Token**（明文 HTTP 传输）。
+
+> 后台入口已从全站菜单撤下（原先博客首页导航里有个「✎ 写文章」）。现在直接访问
+> `/blog/admin.html`，建议加书签。`robots.txt` 已 `Disallow`，页面亦带 `noindex`。
 
 ---
 
@@ -16,7 +29,7 @@
    - 选 **Public**（公开）或 Private 都行
    - 点 **Create repository**
 3. 进入新仓库，点 **Add file → Upload files**。
-4. 打开网站根目录 `C:\Users\Admin\Desktop\girls-last-tour-game`，**全选里面的所有文件和文件夹**（`index.html`、`assets`、`downloads`、`blog`、`robots.txt`、`wrangler.jsonc`）→ 拖到网页上传区。
+4. 打开网站根目录 `D:\Desktop\girls-last-tour-game`，**全选里面的所有文件和文件夹**（`index.html`、`assets`、`downloads`、`blog`、`robots.txt`、`wrangler.jsonc`）→ 拖到网页上传区。
    - ⚠️ 注意：拖的是**网站根目录里面的内容**，不是文件夹本身。上传后仓库根目录应能直接看到 `index.html` 和 `blog`。
    - 博客在 `blog/` 子目录里，所以下面第 3 步的 data.js 路径要填 **`blog/assets/data.js`**。
 5. 底部点 **Commit changes**。

@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /blog/admin.html
 Allow: /
+Sitemap: https://xn--vust4d76m5mbtx4dx6l.top/sitemap.xml

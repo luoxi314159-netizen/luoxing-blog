@@ -9,8 +9,11 @@
 （仓库根）
 ├─ index.html          游戏站首页
 ├─ assets/style.css    游戏站样式
+├─ assets/favicon.svg  站点图标
+├─ assets/shots/       游戏截图（放这里后替换占位 div）
 ├─ downloads/          游戏安装包
-├─ robots.txt
+├─ robots.txt          含 Sitemap 指向
+├─ sitemap.xml         站点地图（中文域名用 punycode）
 ├─ wrangler.jsonc      Cloudflare 静态托管配置
 └─ blog/               博客
    ├─ index.html       文章列表
@@ -32,7 +35,10 @@
 
 整个仓库根即网站，**构建命令留空、输出目录 `/`**。
 
-- 游戏站访问：`https://你的域名/`
-- 博客访问：`https://你的域名/blog/`
-- 博客后台：`https://你的域名/blog/admin.html`
+- 游戏站访问：`http://xn--vust4d76m5mbtx4dx6l.top/`
+- 博客访问：`http://xn--vust4d76m5mbtx4dx6l.top/blog/`
+- 博客后台：`http://xn--vust4d76m5mbtx4dx6l.top/blog/admin.html`
   - 后台里 **data.js 路径** 填 **`blog/assets/data.js`**
+  - 后台入口已从菜单撤下，直接访问该地址并加书签
+- 中文域名的 ASCII 形式为 `xn--vust4d76m5mbtx4dx6l.top`，分享/收录一律用这个
+- ⚠️ HTTPS 证书尚未签发（现为 EdgeOne 默认证书），暂时只有 HTTP 可用
