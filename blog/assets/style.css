@@ -306,4 +306,25 @@ a:hover { text-decoration: underline; }
   .hero h1 { font-size: 1.5rem; }
   .download-card { flex-direction: column; align-items: flex-start; }
   .download-btn { width: 100%; text-align: center; }
+
+  .container { padding: 0 14px; }
+
+  .header-inner {
+    height: auto;
+    min-height: 56px;
+    padding: 8px 0;
+    gap: 6px 12px;
+    flex-wrap: wrap;
+  }
+  .brand { font-size: .9rem; white-space: nowrap; gap: 8px; }
+  .brand-avatar { width: 26px; height: 26px; }
+  .nav { gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
+  .nav a { font-size: .82rem; white-space: nowrap; }
+  .nav a.write-link { padding: 4px 10px; }
+}
+
+@media (max-width: 340px) {
+  .brand { font-size: .82rem; }
+  .nav { gap: 9px; }
+  .nav a { font-size: .78rem; }
 }
