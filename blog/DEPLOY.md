@@ -11,10 +11,11 @@
 - 仓库：`luoxi314159-netizen/luoxing-blog`（Public，默认分支 `main`）
 - 托管：**EdgeOne Pages**（响应头 `Server: edgeone makers`）
 - 域名：`少女终末旅行.top` → `xn--vust4d76m5mbtx4dx6l.top`（中文域名，链接里一律用 punycode）
-- 访问：`http://xn--vust4d76m5mbtx4dx6l.top/`，博客 `/blog/`
-- ⚠️ **HTTPS 证书仍是 EdgeOne 默认证书 `*.cdn.myqcloud.com`**，`https://` 会报证书不匹配；
-  需在 EdgeOne 控制台为该域名申请免费 DV 证书并开启「强制 HTTPS 跳转」。在修好之前，
-  **不要在该域名下输入 GitHub Token**（明文 HTTP 传输）。
+- 访问：`https://xn--vust4d76m5mbtx4dx6l.top/`，博客 `/blog/`
+- ✅ **HTTPS 已签发**（2026-12-04）：证书 CN = 该域名，TrustAsia DV，有效期至 2027-03-04，
+  到期前需续期；`http://` 已 302 跳转到 `https://`。
+- 域名解析在 **DNSPod**（`fitch/ingrid.dnspod.net`），根域名 `@` 为 CNAME 指向
+  `<项目>.pages.dnsoe4.com`（EdgeOne Pages 接入点）。`www` 目前无记录、不可访问。
 
 > 后台入口已从全站菜单撤下（原先博客首页导航里有个「✎ 写文章」）。现在直接访问
 > `/blog/admin.html`，建议加书签。`robots.txt` 已 `Disallow`，页面亦带 `noindex`。

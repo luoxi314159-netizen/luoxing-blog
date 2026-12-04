@@ -39,10 +39,11 @@
 
 整个仓库根即网站，**构建命令留空、输出目录 `/`**。
 
-- 游戏站访问：`http://xn--vust4d76m5mbtx4dx6l.top/`
-- 博客访问：`http://xn--vust4d76m5mbtx4dx6l.top/blog/`
-- 博客后台：`http://xn--vust4d76m5mbtx4dx6l.top/blog/admin.html`
+- 游戏站访问：`https://xn--vust4d76m5mbtx4dx6l.top/`
+- 博客访问：`https://xn--vust4d76m5mbtx4dx6l.top/blog/`
+- 博客后台：`https://xn--vust4d76m5mbtx4dx6l.top/blog/admin.html`
   - 后台里 **data.js 路径** 填 **`blog/assets/data.js`**
   - 后台入口已从菜单撤下，直接访问该地址并加书签
 - 中文域名的 ASCII 形式为 `xn--vust4d76m5mbtx4dx6l.top`，分享/收录一律用这个
-- ⚠️ HTTPS 证书尚未签发（现为 EdgeOne 默认证书），暂时只有 HTTP 可用
+- HTTPS 已签发（TrustAsia DV，2027-03-04 到期），`http` 已强制跳转 `https`
+- 全站带 `rel=canonical` 指向该域名，`*.workers.dev` 副本不会与它竞争收录
