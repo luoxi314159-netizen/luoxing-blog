@@ -326,11 +326,11 @@ a:hover { text-decoration: underline; }
   .header-inner {
     height: auto;
     min-height: 56px;
-    padding: 8px 0;
+    padding: 8px 14px;
     gap: 6px 12px;
     flex-wrap: wrap;
   }
-  .brand { font-size: .9rem; white-space: nowrap; }
+  .brand { font-size: .9rem; white-space: nowrap; min-width: 0; }
   .nav { gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
   .nav a { font-size: .82rem; white-space: nowrap; }
   .nav a.write-link { padding: 4px 10px; }
